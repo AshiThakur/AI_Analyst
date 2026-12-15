@@ -1,0 +1,6 @@
+@AI.SqlAnalyst.Api_HostAddress = http://localhost:5207
+
+GET {{AI.SqlAnalyst.Api_HostAddress}}/api/health
+Accept: application/json
+
+###
